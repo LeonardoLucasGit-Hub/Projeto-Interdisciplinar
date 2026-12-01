@@ -16,7 +16,7 @@ Quem somos
 
 Sobre o projeto
 
- A ideia do projeto é juntar o que a gente aprendeu em PTIC, PC, MBD, GSO1 e IMC em um trabalho só, em vez de fazer uma entrega separada para cada matéria. Assim dá para ver na prática como as disciplinas se conectam.
+ A ideia do projeto é juntar o que a gente aprendeu em PTIC, PC, MBD, GSO1 e IMC em um trabalho só, em vez de fazer uma entrega separada para cada matéria. Assim dá para ver na prática como as disciplinas se conectam e fazendo uma revista digital Byte Block.
 
 Características
 
@@ -43,5 +43,4 @@ Quanto custa: R$ 0,00, porque usaremos ferramentas gratuitas como o canva.
 
 Prompt de IA:
 
-Ainda não fizemos o interdisciplinar então não tem nenhuma ajuda de IA até então, mas pretendemos utilizar para melhor aproveito.
-```
+O interdisciplinar foi feito com ajuda de algumas informações coletadas pela I.A., sem um prompt completo, mas feito pelo canva.```
